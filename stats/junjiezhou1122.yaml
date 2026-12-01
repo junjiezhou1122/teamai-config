@@ -1,5 +1,5 @@
 username: junjiezhou1122
-updatedAt: 2026-12-01T14:40:07.715Z
+updatedAt: 2026-12-01T14:42:58.755Z
 skills:
   ego-browser:
     count: 2
@@ -101,15 +101,15 @@ skills:
     count: 1
     lastUsed: 2026-11-06T12:35:27.167Z
 interventions:
-  sessions: 259
+  sessions: 260
   interrupt: 6
   toolReject: 2
   correction: 6
 prompts: 890
 tokens:
-  input: 18374217
-  output: 1601040
-  cacheRead: 682389799
+  input: 18376073
+  output: 1601710
+  cacheRead: 682521967
   cacheCreation: 541176
 daily:
   2026-09-02:
@@ -389,17 +389,28 @@ daily:
     cacheReadTokens: 789632
     cacheEligibleInputTokens: 913523
     priceVersion: litellm-2026-10-31-b264711
+  2026-12-01:
+    sessionsEnded: 1
+    sessionsSucceeded: 1
+    promptTurns: 1
+    durationMs: 99460
+    sessionsCorrected: 0
+    pricedRequests: 4
+    costMicros: 47257
+    cacheReadTokens: 132168
+    cacheEligibleInputTokens: 134024
+    priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 116
+    sessions: 117
     interrupt: 0
     toolReject: 0
     correction: 0
   prompts: 85
   tokens:
-    input: 1493074
-    output: 141974
-    cacheRead: 16973543
+    input: 1494930
+    output: 142644
+    cacheRead: 17105711
     cacheCreation: 0
   daily:
     2026-10-29:
@@ -486,6 +497,17 @@ attended:
       costMicros: 0
       cacheReadTokens: 789632
       cacheEligibleInputTokens: 913523
+      priceVersion: litellm-2026-10-31-b264711
+    2026-12-01:
+      sessionsEnded: 1
+      sessionsSucceeded: 1
+      promptTurns: 1
+      durationMs: 99460
+      sessionsCorrected: 0
+      pricedRequests: 4
+      costMicros: 47257
+      cacheReadTokens: 132168
+      cacheEligibleInputTokens: 134024
       priceVersion: litellm-2026-10-31-b264711
 outcomes:
   attended:
