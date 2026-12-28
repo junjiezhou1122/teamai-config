@@ -1,5 +1,5 @@
 username: junjiezhou1122
-updatedAt: 2026-12-28T09:11:46.948Z
+updatedAt: 2026-12-28T12:00:27.867Z
 skills:
   ego-browser:
     count: 2
@@ -101,11 +101,11 @@ skills:
     count: 1
     lastUsed: 2026-11-06T12:35:27.167Z
 interventions:
-  sessions: 514
+  sessions: 515
   interrupt: 6
   toolReject: 2
   correction: 6
-prompts: 945
+prompts: 946
 tokens:
   input: 20007120
   output: 1708624
@@ -465,11 +465,11 @@ daily:
     priceVersion: litellm-2026-10-31-b264711
 attended:
   interventions:
-    sessions: 371
+    sessions: 372
     interrupt: 0
     toolReject: 0
     correction: 0
-  prompts: 140
+  prompts: 141
   tokens:
     input: 3125977
     output: 249558
@@ -638,7 +638,7 @@ attended:
 outcomes:
   attended:
     none:
-      sessions: 337
+      sessions: 353
       tokens:
         input: 2333181
         output: 188712
